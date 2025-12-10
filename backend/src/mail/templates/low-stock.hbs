@@ -1,0 +1,8 @@
+<h3>⚠️ Inventory Alert</h3>
+<p>The following items are running low on stock (< 10 units):</p>
+<ul>
+    {{#each products}}
+    <li><b>{{ this.name }}</b> - Stock: {{ this.stock }}</li>
+    {{/each}}
+</ul>
+<p><a href="{{ url }}">Restock Now</a></p>
